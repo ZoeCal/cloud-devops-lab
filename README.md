@@ -228,7 +228,7 @@ These files are reference and strategy documents unless explicitly validated by 
 | `docs/free-tier-devops-toolkit.md` | Free or low-cost DevOps tooling reference |
 | `docs/gitops-strategy.md` | Planned v2 GitOps strategy reference |
 | `docs/bitcoin-monitor-reference.md` | Sanitized infrastructure context for market-data monitoring |
-
+| `docs/service-readiness-review.md` | Operational readiness assessment covering CI/CD, observability, security, recovery, and improvement backlog |
 ---
 
 ## Blockchain and market-data infrastructure context
